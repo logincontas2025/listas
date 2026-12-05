@@ -29,3 +29,4 @@ http://wav2026.shop/get.php?username=010639&password=674891&type=m3u_plus&output
 http://whitebeta.com:80/get.php?username=estaeleclaudete&password=Mg8142366&type=m3u_plus&output=m3u8
 http://wroxfibra.com/get.php?username=22021691&password=84021078&type=m3u_plus&output=m3u8
 http://xhdata808.com:80/get.php?username=mauricio0016&password=C797b229e&type=m3u_plus&output=m3u8
+http://1.life/get.php?username=117943657&password=510869759&type=m3u_plus&output=m3u8
