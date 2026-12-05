@@ -18,6 +18,7 @@ http://multixk.net/get.php?username=hUQr2r&password=JRDpeh&type=m3u_plus&output=
 http://pfsv.io:80/get.php?username=andersonsineri&password=sineri1993&type=m3u_plus&output=m3u8
 http://polenta.world/get.php?username=415653215&password=138453677&type=m3u_plus&output=m3u8
 http://ppmm.live/get.php?username=782334355&password=843806632&type=m3u_plus&output=m3u8
+http://rfcinfinity-infinite.xyz:443/get.php?username=6764523075&password=6540593825&type=m3u_plus&output=m3u8
 http://rg5tv.icu/get.php?username=65689527&password=29278256&type=m3u_plus&output=m3u8
 http://rifmf.shop:8880/get.php?username=20888769&password=27078728&type=m3u_plus&output=m3u8
 http://sep77x.net:80/get.php?username=GiseLLaa333&password=LEaaoo999&type=m3u_plus&output=m3u8
@@ -28,4 +29,6 @@ http://wav2026.shop/get.php?username=010639&password=674891&type=m3u_plus&output
 http://whitebeta.com:80/get.php?username=estaeleclaudete&password=Mg8142366&type=m3u_plus&output=m3u8
 http://wroxfibra.com/get.php?username=22021691&password=84021078&type=m3u_plus&output=m3u8
 http://xhdata808.com:80/get.php?username=mauricio0016&password=C797b229e&type=m3u_plus&output=m3u8
-http://rfcinfinity-infinite.xyz:443/get.php?username=6764523075&password=6540593825&type=m3u_plus&output=m3u8
+http://120202.life/get.php?username=117943657&password=510869759&type=m3u_plus&output=m3u8
+http://120202.life/get.php?username=117943657&password=510869759&type=m3u_plus&output=m3u8
+http://120202.life/get.php?username=117943657&password=510869759&type=m3u_plus&output=m3u8
